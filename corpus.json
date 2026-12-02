@@ -1,0 +1,17 @@
+{
+ "corpus": "ch/geneva/geneva/acts",
+ "path": "switzerland/geneva/geneva/acts",
+ "acts": 113,
+ "future_branch": "futur",
+ "publisher": "Ville de Genève, Règlements de la Ville de Genève (LC 21)",
+ "name": "Geneva (city)",
+ "code": "CH-GE-GENEVE",
+ "language": "fr",
+ "coverage": "113 acts, 113 dated versions from 1981-02-01 to 2026-10-01; current text only, as the publisher gave it",
+ "history": "current-only",
+ "history_from": "1981-02-01",
+ "record_to": "2026-11-02",
+ "checked_on": "2026-11-02",
+ "record_note": "Publisher: Ville de Genève, Règlements de la Ville de Genève (LC 21).",
+ "in_force_trailer": "In-force"
+}
